@@ -1,0 +1,2 @@
+"use strict";var populationCollection=document.querySelectorAll("span.population"),averageAmount=0,total=0;populationCollection.forEach(function(e){var t=e.innerHTML.replaceAll(",","");(+t||0==+t)&&(averageAmount++,total+=+t)});var average=Math.floor(total/averageAmount),averageElement=document.querySelector("span.average-population"),totalElement=document.querySelector("span.total-population");averageElement.innerText=average.toLocaleString("en-US"),totalElement.innerText=total.toLocaleString("en-US");
+//# sourceMappingURL=js_get_data_DOM.9ca0b25f.js.map
